@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Вычисление квадрата</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+<h2>Введите число:</h2>
+<form th:action="@{/square}" method="post">
+    <input type="number" step="any" name="number" required>
+    <button type="submit">Посчитать квадрат</button>
+</form>
+</body>
+</html>
